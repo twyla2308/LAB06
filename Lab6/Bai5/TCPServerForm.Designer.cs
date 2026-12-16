@@ -1,4 +1,4 @@
-﻿namespace Lab3.Bai5
+﻿namespace Lab6.Bai5
 {
     partial class TCPServerForm
     {

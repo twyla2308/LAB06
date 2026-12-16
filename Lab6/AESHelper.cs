@@ -3,7 +3,7 @@ using System.IO;
 using System.Security.Cryptography;
 using System.Text;
 
-namespace Lab3
+namespace Lab6
 {
     public static class AESHelper
     {

@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace Lab3.Bai5
+namespace Lab6.Bai5
 {
     public partial class TCPServerForm : Form
     {
