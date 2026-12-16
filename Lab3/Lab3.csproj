@@ -47,66 +47,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AESHelper.cs" />
-    <Compile Include="Bai1\Bai1.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai1\Bai1.Designer.cs">
-      <DependentUpon>Bai1.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai1\UDPClientForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai1\UDPClientForm.Designer.cs">
-      <DependentUpon>UDPClientForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai1\UDPServerForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai1\UDPServerForm.Designer.cs">
-      <DependentUpon>UDPServerForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai2\Bai2.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai2\Bai2.Designer.cs">
-      <DependentUpon>Bai2.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai3\Bai3.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai3\Bai3.Designer.cs">
-      <DependentUpon>Bai3.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai3\TCPClientForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai3\TCPClientForm.Designer.cs">
-      <DependentUpon>TCPClientForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai3\TCPServerForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai3\TCPServerForm.Designer.cs">
-      <DependentUpon>TCPServerForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai4\Bai4.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai4\Bai4.Designer.cs">
-      <DependentUpon>Bai4.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai4\TCPClientForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai4\TCPClientForm.Designer.cs">
-      <DependentUpon>TCPClientForm.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Bai4\TCPServerForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Bai4\TCPServerForm.Designer.cs">
-      <DependentUpon>TCPServerForm.cs</DependentUpon>
-    </Compile>
     <Compile Include="Bai5\Bai5.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -125,52 +65,13 @@
     <Compile Include="Bai5\TCPServerForm.Designer.cs">
       <DependentUpon>TCPServerForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Menu.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Menu.Designer.cs">
-      <DependentUpon>Menu.cs</DependentUpon>
-    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Bai1\Bai1.resx">
-      <DependentUpon>Bai1.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai1\UDPClientForm.resx">
-      <DependentUpon>UDPClientForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai1\UDPServerForm.resx">
-      <DependentUpon>UDPServerForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai2\Bai2.resx">
-      <DependentUpon>Bai2.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai3\Bai3.resx">
-      <DependentUpon>Bai3.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai3\TCPClientForm.resx">
-      <DependentUpon>TCPClientForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai3\TCPServerForm.resx">
-      <DependentUpon>TCPServerForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai4\Bai4.resx">
-      <DependentUpon>Bai4.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai4\TCPClientForm.resx">
-      <DependentUpon>TCPClientForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Bai4\TCPServerForm.resx">
-      <DependentUpon>TCPServerForm.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Bai5\TCPClientForm.resx">
       <DependentUpon>TCPClientForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Bai5\TCPServerForm.resx">
       <DependentUpon>TCPServerForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Menu.resx">
-      <DependentUpon>Menu.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
